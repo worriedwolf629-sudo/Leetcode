@@ -95,6 +95,7 @@ The solutions in this repository are categorized by topic:
 | [0347-top-k-frequent-elements](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0485-max-consecutive-ones](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0641-design-circular-deque](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0641-design-circular-deque) |
 | [0704-binary-search](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0704-binary-search) |
 | [0867-transpose-matrix](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0867-transpose-matrix) |
 | [0875-koko-eating-bananas](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0875-koko-eating-bananas) |
@@ -208,6 +209,7 @@ The solutions in this repository are categorized by topic:
 | [0021-merge-two-sorted-lists](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0203-remove-linked-list-elements](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0203-remove-linked-list-elements) |
+| [0641-design-circular-deque](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0641-design-circular-deque) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -243,4 +245,12 @@ The solutions in this repository are categorized by topic:
 | [0094-binary-tree-inorder-traversal](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+## Design
+|  |
+| ------- |
+| [0641-design-circular-deque](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0641-design-circular-deque) |
+## Queue
+|  |
+| ------- |
+| [0641-design-circular-deque](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0641-design-circular-deque) |
 <!---LeetCode Topics End-->
