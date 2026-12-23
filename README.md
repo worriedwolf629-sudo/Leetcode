@@ -245,10 +245,12 @@ The solutions in this repository are categorized by topic:
 | [0094-binary-tree-inorder-traversal](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0155-min-stack](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0232-implement-queue-using-stacks) |
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0641-design-circular-deque](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0641-design-circular-deque) |
 ## Queue
