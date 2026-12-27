@@ -97,6 +97,7 @@ The solutions in this repository are categorized by topic:
 | [0540-single-element-in-a-sorted-array](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0641-design-circular-deque](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0641-design-circular-deque) |
 | [0704-binary-search](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0704-binary-search) |
+| [0706-design-hashmap](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0706-design-hashmap) |
 | [0867-transpose-matrix](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0867-transpose-matrix) |
 | [0875-koko-eating-bananas](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -118,6 +119,7 @@ The solutions in this repository are categorized by topic:
 | [0217-contains-duplicate](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0706-design-hashmap](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0706-design-hashmap) |
 ## Binary Search
 |  |
 | ------- |
@@ -210,6 +212,7 @@ The solutions in this repository are categorized by topic:
 | [0141-linked-list-cycle](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0203-remove-linked-list-elements](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0203-remove-linked-list-elements) |
 | [0641-design-circular-deque](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0641-design-circular-deque) |
+| [0706-design-hashmap](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0706-design-hashmap) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -253,9 +256,14 @@ The solutions in this repository are categorized by topic:
 | [0155-min-stack](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0641-design-circular-deque](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0641-design-circular-deque) |
+| [0706-design-hashmap](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0706-design-hashmap) |
 ## Queue
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0641-design-circular-deque](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0641-design-circular-deque) |
+## Hash Function
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/worriedwolf629-sudo/Leetcode/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
